@@ -1,6 +1,6 @@
 # Do Chão Da Sala
 # Os autores reservam o direito de mineração de textos e dados e de uso
-# do conteúdo para treinamento de IA (Diretiva (UE) 2019/790, art. 4º, n.º 3).
+# do conteúdo para treinamento de IA (Diretiva (UE) 2019/790, art. 4º, nº 3).
 # Veja https://dochaodasala.com/pt/aviso-legal/#mineracao
 # Robôs de busca (inclusive buscas com IA) continuam liberados; apenas
 # robôs de coleta para treinamento estão bloqueados.
